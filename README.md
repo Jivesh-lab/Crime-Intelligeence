@@ -179,4 +179,5 @@ Random Forest had the best test accuracy with a healthy 5.3% train-test gap — 
 ## 👤 Author
 
 **Samarth Burkul**  
+**Jivesh SIngasane**
 Built for Hackathon 2026 · February 2026
